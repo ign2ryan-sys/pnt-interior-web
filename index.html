@@ -305,10 +305,41 @@ html,body{background:var(--cream);color:var(--ink);font-family:var(--sans)}
 .back{left:16px;top:116px;padding:9px 14px;font-size:10px}
 .foot{height:46px;justify-content:center}.foot b{display:none}.foot a{margin:0 10px;white-space:nowrap}
 }
+
+/* ===== header & hero: dasar (desktop tetap seperti semula) ===== */
+.hh .wm b{font-weight:inherit}.hh .hr{display:flex;align-items:center;gap:18px}.hh .wa svg,.hh .mb,.mn,.htx .gl,.htx button i{display:none}
+.ht{text-transform:uppercase}.htx button span{text-transform:uppercase}
+@media (max-width:700px){
+.hh{height:68px;padding:0 22px}
+.hh .wm{display:flex;flex-direction:column;gap:3px;line-height:1}
+.hh .wm b{font-size:24px;font-weight:700;letter-spacing:.2em}
+.hh .wm span{font-size:7.5px;letter-spacing:.34em;font-weight:500}
+.hh.solid .wm b{font-size:20px}
+.hh .wa span{display:none}.hh .wa svg{display:block}
+.hh .mb{display:flex;flex-direction:column;justify-content:center;gap:6px;width:28px;height:44px;color:inherit}
+.hh .mb i{display:block;width:100%;height:2px;background:currentColor;transition:transform .28s var(--ease),opacity .2s var(--ease)}
+.hh .mb.opn i:nth-child(1){transform:translateY(8px) rotate(45deg)}.hh .mb.opn i:nth-child(2){opacity:0}.hh .mb.opn i:nth-child(3){transform:translateY(-8px) rotate(-45deg)}
+.hh.mo{background:var(--cream);color:var(--ink)}
+.mn{display:flex;flex-direction:column;position:fixed;inset:68px 0 0 0;z-index:121;background:var(--cream);color:var(--ink);padding:18px 22px 40px;overflow:auto;font-family:var(--sans)}
+.mn[hidden]{display:none}
+.mn a{font-size:22px;letter-spacing:.01em;padding:17px 0;border-bottom:1px solid #e2dccd;color:var(--ink);text-decoration:none;cursor:pointer}
+#home .mn a.w{margin-top:26px;border:0;background:var(--ink);color:var(--cream);font-size:15px;font-weight:600;text-align:center;padding:16px;border-radius:6px}
+.hsh{background:linear-gradient(180deg,rgba(0,0,0,.34),rgba(0,0,0,0) 26%,rgba(0,0,0,0) 46%,rgba(30,20,14,.72) 78%,rgba(30,20,14,.86))}
+.htx{left:26px;right:26px;bottom:44px;text-align:left}
+.ht{font-family:var(--sans);font-weight:400;font-size:inherit;letter-spacing:0;padding-left:0;line-height:1;text-transform:none}
+.ht .e{display:block;font-size:11px;letter-spacing:.3em;text-transform:uppercase;color:#d8b77a;font-weight:500}
+.ht .m{display:block;font-size:35px;line-height:1.08;letter-spacing:.005em;margin-top:10px;max-width:6.7em}
+.htx .gl{display:block;width:44px;height:2px;background:#c9a565;margin-top:20px}
+.htx p{margin:16px 0 0;max-width:none;font-size:15px;line-height:1.55;letter-spacing:.005em;opacity:.95}
+.htx button{margin-top:24px;display:inline-flex;align-items:center;gap:16px;background:#ecdfca;color:#2a2622;border:0;border-radius:6px;padding:15px 24px;font-size:15px;font-weight:600;letter-spacing:.005em}
+.htx button span{text-transform:none}.htx button i{display:inline;font-style:normal;font-weight:400}
+.htx button:hover{background:#f6efe0;color:#2a2622}
+}
 </style></head><body>
 <div id="opener"><div class="wm" id="owm">pnt interior design</div></div>
-<div id="home"><header class="hh"><a class="wm" onclick="hs(0)">PNT INTERIOR DESIGN</a><nav><a onclick="hs('#h-proj')">PROYEK</a><a onclick="hs('#h-ob')">BERJALAN</a><a onclick="hs('#h-studio')">STUDIO</a><a onclick="hs('#h-film')">FILM</a><a onclick="hs('#h-des')">DESAINER</a><a onclick="hs('#h-kontak')">KONTAK</a></nav><a class="wa" href="https://wa.me/6287787066513" target="_blank" rel="noopener">WHATSAPP</a></header>
-<section class="hero" id="hero"><div class="him" id="him"></div><div class="hsh"></div><div class="htx"><h1 class="ht">DESAIN INTERIOR UNTUK HUNIAN DAN RUANG USAHA</h1><p>Dapur, kamar, toko, dan café yang dirancang dari denah sampai detail material.</p><button onclick="hs('#h-proj')">LIHAT PROYEK</button></div></section>
+<div id="home"><header class="hh"><a class="wm" onclick="hs(0)" aria-label="PNT Interior Design"><b>PNT</b> <span>INTERIOR DESIGN</span></a><nav><a onclick="hs('#h-proj')">PROYEK</a><a onclick="hs('#h-ob')">BERJALAN</a><a onclick="hs('#h-studio')">STUDIO</a><a onclick="hs('#h-film')">FILM</a><a onclick="hs('#h-des')">DESAINER</a><a onclick="hs('#h-kontak')">KONTAK</a></nav><div class="hr"><a class="wa" href="https://wa.me/6287787066513" target="_blank" rel="noopener" aria-label="WhatsApp"><span>WHATSAPP</span><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 20.5l1.2-4.3A8.5 8.5 0 1 1 8 19.4z"/><path d="M9.2 8.3c-.3 1 .2 2.600 1.700 4.100s3 2.100 4 1.800l.900-1.300-1.800-1-.900.700c-.700-.300-1.500-1.100-1.900-1.900l.700-.900-1-1.800z" fill="currentColor" stroke="none"/></svg></a><button class="mb" aria-label="Buka menu" aria-expanded="false" onclick="mnu()"><i></i><i></i><i></i></button></div></header>
+<div class="mn" id="mn" hidden><a onclick="mnu(0);hs('#h-proj')">Proyek</a><a onclick="mnu(0);hs('#h-ob')">Proyek berjalan</a><a onclick="mnu(0);hs('#h-studio')">Studio</a><a onclick="mnu(0);hs('#h-film')">Film</a><a onclick="mnu(0);hs('#h-des')">The Designers</a><a onclick="mnu(0);hs('#h-kontak')">Kontak</a><a class="w" href="https://wa.me/6287787066513" target="_blank" rel="noopener">WhatsApp 0877-8706-6513</a></div>
+<section class="hero" id="hero"><div class="him" id="him"></div><div class="hsh"></div><div class="htx"><h1 class="ht"><span class="e">Desain Interior Untuk</span> <span class="m">Hunian dan Ruang Usaha</span></h1><div class="gl" aria-hidden="true"></div><p>Dapur, kamar, toko, dan café yang dirancang dari denah sampai detail material.</p><button onclick="hs('#h-proj')"><span>Lihat Proyek</span><i aria-hidden="true">→</i></button></div></section>
 <section class="hsec" id="h-proj"><div class="vl">PROYEK</div><div class="pg" id="pg"></div><div class="vl r">PROYEK</div></section>
 <section class="hsec ob-sec" id="h-ob"><div class="vl">BERJALAN</div><div class="dh rv"><h2>Proyek berjalan</h2><p>Dua proyek yang sedang kami kerjakan saat ini, lengkap dengan tahap pengerjaannya.</p></div>
 <div class="og">
@@ -355,6 +386,7 @@ const PROJ=[{live:1,name:'TooLucky TCG Store',desc:'Toko kartu koleksi dengan mi
 {name:'Kedai Kopi',desc:'Counter microcement, rak kayu terbuka, dan lantai teraso.',cat:'Interior',type:'F&B',loc:'Contoh',img:'h_cafe'},
 {name:'Rumah Gading Serpong',desc:'Hunian modern yang hangat dan timeless. Ruang keluarga, area TV, kitchen, dan kamar tidur dengan panel kayu dan rak berlampu.',cat:'Interior',type:'Hunian',loc:'Gading Serpong',img:'p_gading'},
 {name:'Kantor Kecil',desc:'Meja bersama dari oak dan ruang rapat berdinding kaca.',cat:'Interior',type:'Kantor',loc:'Contoh',img:'h_office'}].filter(p=>I[p.img]);
+function mnu(f){const m=$('mn'),b=document.querySelector('.mb'),o=f===undefined?m.hidden:!!f;m.hidden=!o;b.setAttribute('aria-expanded',o);b.classList.toggle('opn',o);document.querySelector('.hh').classList.toggle('mo',o)}
 function hs(q){const h=$('home');h.scrollTo({top:q?h.querySelector(q).offsetTop-40:0,behavior:RM?'auto':'smooth'})}
 const TEAM=[{n:'Ignatius Ryan Christian',r:'CREATIVE DIRECTOR',img:'t_ryan',b:'Ryan lulus dari Desain Komunikasi Visual Universitas Tarumanagara dan menangani proyek interior sejak 2015. Ia memimpin arah konsep setiap proyek PNT, mulai dari moodboard dan pemilihan material sampai visual 3D yang dipresentasikan ke klien. Latar belakang komunikasi visualnya membuat tiap ruang punya identitas yang jelas, terutama untuk toko, café, dan ruang usaha yang perlu tampil beda dari sebelahnya.'},{n:'FX Ivan Julian',r:'LEAD INTERIOR DESIGNER',img:'t_ivan',b:'Ivan menempuh pendidikan desain interior di Universitas Pelita Harapan. Ia mengerjakan denah, gambar kerja, dan detail furnitur custom, lalu mengawal pengerjaan di lapangan supaya yang terpasang sama dengan yang digambar. Fokusnya pada tata ruang yang efisien, ukuran yang pas untuk dipakai sehari-hari, dan sambungan yang rapi sampai ke bagian yang jarang dilihat orang.'},{n:'Wina Soegianto',r:'PRINCIPAL DESIGNER',img:'t_sri',b:'Ibu Wina berkarya di dunia interior sejak 1998 dan merancang seluruh desain untuk Belleza Group. Pengalaman hampir tiga dekade membuatnya paham betul karakter material, perhitungan biaya, dan cara kerja di lapangan. Ia meninjau setiap desain PNT sebelum sampai ke klien, memastikan hasilnya bukan hanya bagus di gambar, tetapi juga awet dan nyaman dipakai bertahun-tahun.'}];
 const FILM=[{k:'v1',t:'Setiap langkah pulang',d:'Rumah yang dirancang mengikuti rutinitas penghuninya, dari ruang keluarga sampai wastafel.'},{k:'v2',t:'A space that feels right',d:'Tata letak yang dipikirkan dan interior yang menyatu dari satu ruang ke ruang berikutnya.'},{k:'v3',t:'Design, build, furnish, realize',d:'Empat tahap kerja PNT Interior Studio, dari gambar pertama sampai ruang siap dihuni.'}].filter(f=>R[f.k]);
